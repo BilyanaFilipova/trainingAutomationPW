@@ -1,6 +1,7 @@
 import { readRequests, writeSummary } from './io';
 import { buildReport, printReport } from './report';
 import { validateAll } from './validation';
+import { buildCategoryReport, printCategoryReport } from './category-report';
 
 // Run with: npx tsx src/main.ts [path]   (default: data/requests.json)
 const INPUT_PATH = process.argv[2] ?? 'data/requests.json';
@@ -16,6 +17,14 @@ function main(): void {
     printReport(report, invalid);
 
     writeSummary('out/summary.json', report);
+    
+
+    // Category report
+    const categoryReport = buildCategoryReport(valid);
+
+    printCategoryReport(categoryReport);
+
+    writeSummary('out/category-summary.json', categoryReport)
 
     process.exitCode = invalid.length > 0 ? 1 : 0;
 
