@@ -127,44 +127,44 @@ describe('isOverdue', () => {
 
     });
 
-});
 
+    // Negative tests
+    // Arrange
+    test.each([
+        {
+            createdHour: 10,
+            nowHour: 9,
+            priority: 1,
+            expectedError: 'createdHour cannot be greater than nowHour'
+        },
+        {
+            createdHour: 20,
+            nowHour: 10,
+            priority: 2,
+            expectedError: 'createdHour cannot be greater than nowHour'
+        },
+        {
+            createdHour: 10,
+            nowHour: 15,
+            priority: 0,
+            expectedError: 'Invalid priority'
+        },
+        {
+            createdHour: 10,
+            nowHour: 15,
+            priority: 5,
+            expectedError: 'Invalid priority'
+        }
+    ])('throws "$expectedError" for created $createdHour, now $nowHour and priority $priority',
+        ({ createdHour, nowHour, priority, expectedError }) => {
 
-// Negative tests
-// Arrange
-test.each([
-    {
-        createdHour: 10,
-        nowHour: 9,
-        priority: 1,
-        expectedError: 'createdHour cannot be greater than nowHour'
-    },
-    {
-        createdHour: 20,
-        nowHour: 10,
-        priority: 2,
-        expectedError: 'createdHour cannot be greater than nowHour'
-    },
-    {
-        createdHour: 10,
-        nowHour: 15,
-        priority: 0,
-        expectedError: 'Invalid priority'
-    },
-    {
-        createdHour: 10,
-        nowHour: 15,
-        priority: 5,
-        expectedError: 'Invalid priority'
-    }
-])('throws "$expectedError" for created $createdHour, now $nowHour and priority $priority',
-    ({ createdHour, nowHour, priority, expectedError }) => {
+        // Act - prepare the action
+        const action = () => isOverdue(createdHour, nowHour, priority);
 
-    // Act - prepare the action
-    const action = () => isOverdue(createdHour, nowHour, priority);
+        // Assert
+        expect(action).toThrow(expectedError);
 
-    // Assert
-    expect(action).toThrow(expectedError);
+    });
 
 });
 
