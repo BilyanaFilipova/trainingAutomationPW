@@ -321,4 +321,24 @@ describe('generateSummary', () => {
         }
     );
 
+    // Additional title validation scenarios
+
+    // Arrange
+    test.each([
+        { title: '     ', expected: true },
+        { title: '    ', expected: false },
+        { title: '12345', expected: true },
+        { title: '!@#$%', expected: true },
+        { title: '  A  ', expected: true }
+    ])('returns $expected for title "$title"',
+        ({ title, expected }) => {
+
+            // Act
+            const result = validateTitle(title);
+
+            // Assert
+            expect(result).toBe(expected);
+
+        });
+
 });
