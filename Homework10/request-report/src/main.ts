@@ -17,14 +17,14 @@ function main(): void {
     printReport(report, invalid);
 
     writeSummary('out/summary.json', report);
-    
+
 
     // Category report
     const categoryReport = buildCategoryReport(valid);
 
     printCategoryReport(categoryReport);
 
-    writeSummary('out/category-summary.json', categoryReport)
+    writeSummary('out/category-summary.json', categoryReport);
 
     process.exitCode = invalid.length > 0 ? 1 : 0;
 
