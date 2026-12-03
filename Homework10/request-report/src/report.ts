@@ -1,5 +1,6 @@
 import type { InvalidEntry, Report, ServiceRequest } from './types';
 import { slaHours, overdueHours } from './sla';
+import { STATUSES } from './types';
 
 // Group the valid requests by status. Inside each group, overdue requests come first.
 // Do not mutate the input array.
@@ -19,7 +20,13 @@ export function buildReport(valid: readonly ServiceRequest[]): Report {
     });
   }
 
-  for (const group of Object.values(report)) {
+  // for (const group of Object.values(report)) {
+  //   group.sort((a, b) => b.overdueHours - a.overdueHours);
+  // }
+
+  for (const status of STATUSES) {
+    const group = report[status];
+
     group.sort((a, b) => b.overdueHours - a.overdueHours);
   }
 
