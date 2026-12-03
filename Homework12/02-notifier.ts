@@ -12,4 +12,3 @@ class EmailNotifier implements Notifier {
 }
 const notifier = new EmailNotifier('smtp.city.test');
 notifier.send('clerk1@city.test', 'Request approved');
-

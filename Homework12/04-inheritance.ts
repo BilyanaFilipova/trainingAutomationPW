@@ -3,7 +3,7 @@ class User {
 }
 
 class Citizen extends User {
-    constructor(email: string) 
+    constructor(email: string)
     {
         super(email);
     }
@@ -11,9 +11,9 @@ class Citizen extends User {
 
 class Clerk extends User {
     constructor(
-        email: string, 
-        public readonly department: string, 
-        public readonly canApprove: boolean) 
+        email: string,
+        public readonly department: string,
+        public readonly canApprove: boolean)
         {
         super(email);
         }
@@ -21,9 +21,9 @@ class Clerk extends User {
 
 class Supervisor extends User {
     constructor(
-        email: string, 
-        public readonly department: string, 
-        public readonly teamSize: number) 
+        email: string,
+        public readonly department: string,
+        public readonly teamSize: number)
         {
         super(email);
         }

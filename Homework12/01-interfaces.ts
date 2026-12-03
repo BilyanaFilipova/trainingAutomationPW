@@ -4,29 +4,29 @@ interface User {
 }
 
 interface Clerk extends User {
-  role: 'Clerk';  
+  role: 'Clerk';
   department: string;
   canApprove: boolean;
 }
 
 const clerk1: Clerk = {
-  email: 'clerk1@city.test', 
+  email: 'clerk1@city.test',
   role: 'Clerk',
-  department: 'Roads', 
+  department: 'Roads',
   canApprove: true,
 };
 
 const clerk2: Clerk = {
-  email: 'clerk2@city.test', 
+  email: 'clerk2@city.test',
   role: 'Clerk',
-  department: 'Public Safety', 
+  department: 'Public Safety',
   canApprove: false,
 };
 
 const clerk3: Clerk = {
-  email: 'clerk3@city.test', 
+  email: 'clerk3@city.test',
   role: 'Clerk',
-  department: 'Parks', 
+  department: 'Parks',
   canApprove: false,
 };
 
