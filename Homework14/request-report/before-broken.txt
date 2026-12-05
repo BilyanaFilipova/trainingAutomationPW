@@ -1,0 +1,26 @@
+
+> request-report@1.0.0 start:broken
+> tsx src/main.ts data/broken.json
+
+
+=== SERVICE REQUEST REPORT ===
+
+Submitted (1)
+REQ-201 [P3] Broken swing on the playground (Parks) | Open: 30h | SLA: 24h | OVERDUE by 6h
+
+In Review (1)
+REQ-208 [P1] Pothole on the ring road (Roads) | Open: 7h | SLA: 4h | OVERDUE by 3h
+
+Resolved (0)
+
+=== INVALID ENTRIES (6) ===
+Index: 1 | Field: id | Error: ID must be an integer
+Index: 2 | Field: title | Error: Title must have at least 5 characters
+Index: 3 | Field: priority | Error: Priority must be an integer from 1 to 5
+Index: 4 | Field: status | Error: Invalid status
+Index: 5 | Field: hoursOpen | Error: Hours open must be a non-negative number
+Index: 6 | Field: request | Error: Request must be an object
+
+=== CATEGORY REPORT ===
+Parks | Requests: 1 | Average hours open: 30.00h
+Roads | Requests: 1 | Average hours open: 7.00h
