@@ -1,0 +1,35 @@
+
+> request-report@1.0.0 start
+> tsx src/main.ts
+
+
+=== SERVICE REQUEST REPORT ===
+
+Submitted (5)
+REQ-107 [P4] Noisy construction at night (Noise) | Open: 80h | SLA: 72h | OVERDUE by 8h
+REQ-101 [P2] Broken street light on Vitosha Blvd (Lighting) | Open: 30h | SLA: 24h | OVERDUE by 6h
+REQ-103 [P3] Overflowing bins near the market (Waste) | Open: 12h | SLA: 24h | No overdue
+REQ-105 [P1] Water leak under the bridge (Water) | Open: 2h | SLA: 4h | No overdue
+REQ-110 [P5] Bench broken in the city garden (Parks) | Open: 20h | SLA: 72h | No overdue
+
+In Review (4)
+REQ-106 [P2] Fallen tree blocks the bike path (Parks) | Open: 50h | SLA: 24h | OVERDUE by 26h
+REQ-102 [P1] Pothole in front of the school (Roads) | Open: 9h | SLA: 4h | OVERDUE by 5h
+REQ-112 [P4] Recycling not collected this week (Waste) | Open: 75h | SLA: 72h | OVERDUE by 3h
+REQ-109 [P1] Traffic light stuck on red (Lighting) | Open: 6h | SLA: 4h | OVERDUE by 2h
+
+Resolved (3)
+REQ-104 [P5] Graffiti on the library wall (Parks) | Open: 140h | SLA: 72h | No overdue
+REQ-108 [P1] Missing manhole cover (Roads) | Open: 3h | SLA: 4h | No overdue
+REQ-111 [P3] Low water pressure in block 12 (Water) | Open: 40h | SLA: 24h | No overdue
+
+=== INVALID ENTRIES (0) ===
+No invalid entries.
+
+=== CATEGORY REPORT ===
+Lighting | Requests: 2 | Average hours open: 18.00h
+Roads | Requests: 2 | Average hours open: 6.00h
+Waste | Requests: 2 | Average hours open: 43.50h
+Parks | Requests: 3 | Average hours open: 70.00h
+Water | Requests: 2 | Average hours open: 21.00h
+Noise | Requests: 1 | Average hours open: 80.00h
